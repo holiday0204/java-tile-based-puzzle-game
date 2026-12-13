@@ -1,0 +1,8 @@
+Maze.level	Maze	Navigate a small maze to reach the exit.	Tomas
+LongIce.level	The long way round	A long ice path with a block and trap. Watchout!	Eris
+TwoDoors.level	Two Doors	Find two keys to unlock two doors.	Tomas
+BounceRoom.level	Bounce Room	A level with lots of bouncing balls.	Tomas
+FrogDirt.level	Tricky Escape	Capture the chips and escape from the frog.	Eris
+ErrorHandle.level	This Level Doesnt Load	A demonstration of exception handling within the level loader.	Eris
+BuggedOut.level	Bugged Out	Watch as the bug spins round in circles.	Eris
+Ice.level	Ice Level	The block will murder you.	Eris
